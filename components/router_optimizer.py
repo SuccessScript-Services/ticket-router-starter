@@ -93,7 +93,7 @@ class RouterOptimizer(Component):
                   f"Time: {seconds:.0f} s", "", "Final instructions:", instructions]
         self.save_row(first, score, heldout_first, heldout_final, seconds)
         self.status = f"{first:.3f} -> {score:.3f}"
-        return Message(text="\n".join(lines))
+        return Message(text="  \n".join(lines))
 
     def save_row(self, first, final, heldout_first, heldout_final, seconds):
         new_file = not RESULTS_CSV.exists()
