@@ -1,0 +1,181 @@
+ticket,category
+"I was charged twice for my March invoice, please fix it.",billing
+Why did my monthly price go up from 12 to 15 dollars?,billing
+The package arrived crushed and I just want my money back.,billing
+Can I get a refund for the headphones that stopped working after a week?,billing
+My card was declined but the order still shows as paid. Which is it?,billing
+Please send me a VAT invoice for last quarter.,billing
+You billed me for the annual plan but I chose monthly.,billing
+"The courier lost my parcel, I'd like the amount returned to my card.",billing
+There's a charge from you I don't recognise on my statement.,billing
+The app kept crashing all month so I want a partial refund.,billing
+How do I update the credit card you charge each month?,billing
+"Wrong size was delivered, just refund me, I don't want a replacement.",billing
+The promo code didn't apply and I paid full price.,billing
+"I cancelled the order before it shipped, where is my refund?",billing
+Can you split my payment into two instalments?,billing
+Your discount email said 20 percent off but checkout charged the normal price.,billing
+"Money back please, the blender arrived with a cracked jug.",billing
+"I paid in euros but was charged a conversion fee, can you reverse it?",billing
+The receipt shows tax twice.,billing
+I want a refund for the two days the service was down.,billing
+Can I pay by bank transfer instead of card?,billing
+My invoice lists a product I never ordered.,billing
+"Delivery took three weeks, I expect the shipping fee refunded.",billing
+I was charged after my free trial even though I never added a plan.,billing
+Please refund the duplicate order I placed by mistake.,billing
+Is there a student discount on the yearly plan?,billing
+The item never arrived and I'd rather have the money than wait.,billing
+Why is there a 5 dollar fee on my bill this month?,billing
+"The laptop sleeve has a broken zip, I'm asking for my money back.",billing
+I need a copy of all invoices from 2025 for my accountant.,billing
+You charged my old card even though I added a new one.,billing
+Refund request: the software licence key you sent doesn't work.,billing
+The total at checkout was higher than the price on the product page.,billing
+I'd like a credit note for the faulty batch of cables.,billing
+Can you waive the late payment fee? It was the bank's error.,billing
+I returned the jacket two weeks ago and haven't seen the refund yet.,billing
+The app crashes every time I open the settings page.,technical
+Sync between my phone and laptop stopped working yesterday.,technical
+I get error 502 when uploading a file larger than 10 MB.,technical
+The dashboard takes more than a minute to load.,technical
+Export to PDF produces a blank page.,technical
+Notifications stopped arriving on Android after the last update.,technical
+The search bar returns no results even for exact titles.,technical
+The desktop app freezes when I drag in a folder.,technical
+"My reports show yesterday's data, not today's.",technical
+The API returns 429 even though I'm well under the rate limit.,technical
+Images in the editor appear rotated sideways.,technical
+Dark mode makes the text unreadable in tables.,technical
+The webhook fires twice for every event.,technical
+Printing from the web app cuts off the right margin.,technical
+The calendar integration shows events an hour late.,technical
+CSV import fails with 'unexpected column' on a file that worked last week.,technical
+Video calls drop after exactly ten minutes.,technical
+The mobile app drains my battery even when closed.,technical
+"Autosave doesn't save, I lost an hour of work.",technical
+The chart widget shows NaN for every value.,technical
+Keyboard shortcuts stopped working in Firefox.,technical
+The barcode scanner in the app won't focus.,technical
+Every time I click Share the page reloads and nothing happens.,technical
+Your browser extension slows every page down.,technical
+The app says 'offline' even though my wifi works.,technical
+Attachments over 5 MB never finish uploading.,technical
+The installer on Windows stops at 90 percent.,technical
+Data in the shared workspace is out of sync for my teammates.,technical
+The timer feature resets to zero when I switch tabs.,technical
+Our integration gets a timeout from your API every night at 2am.,technical
+Graphs render as black squares on my iPad.,technical
+Search results show items I deleted last month.,technical
+"The app crashes on launch since the update, but my login is fine.",technical
+Undo removes two steps instead of one.,technical
+Copy and paste from Word loses all formatting.,technical
+The scheduled email reports arrive empty.,technical
+"I can't log in, it says my password is wrong but I just reset it.",account
+The two-factor code never arrives by SMS.,account
+How do I change the email address on my profile?,account
+The password reset link says it has expired.,account
+I'm locked out after too many login attempts.,account
+Please add my colleague as an admin on our team account.,account
+"I lost my phone with the authenticator app, how do I get in?",account
+Login with Google shows 'account not found'.,account
+Can I merge my two accounts into one?,account
+I want to change my username.,account
+"The verification email never came, so I can't activate my account.",account
+Someone else seems to have logged into my account from another country.,account
+How do I remove a former employee's access?,account
+The app keeps logging me out every few minutes.,account
+I need to transfer ownership of the workspace to my manager.,account
+My account shows the wrong company name.,account
+Single sign-on with our Okta stopped letting people in.,account
+I forgot which email I signed up with.,account
+The login page loops back to itself after I enter my password.,account
+How do I turn on two-factor authentication?,account
+I changed my email and now I can't sign in with either address.,account
+My teammate's invite link says it is invalid.,account
+Please update my phone number for security codes.,account
+I'm getting 'session expired' right after logging in.,account
+Can I have read-only users on my plan?,account
+The backup codes you gave me don't work.,account
+I can't access the admin panel anymore although I'm the owner.,account
+How do I reset my password if I no longer have that email?,account
+My profile picture upload keeps failing on the account page.,account
+Our new hire never received the invitation email.,account
+The app won't let me sign in after I enabled 2FA.,account
+Please change the account holder's name after my marriage.,account
+Face ID login stopped working on my iPhone.,account
+I see someone else's name on my account dashboard.,account
+How can I see the login history for my account?,account
+My password manager fills the form but the sign-in button stays grey.,account
+My order still says 'processing' after a week.,shipping
+The parcel arrived but the box was empty.,shipping
+I received a blue mug instead of the green one I ordered.,shipping
+Can you deliver to a different address than my billing address?,shipping
+The tracking number doesn't work on the courier's site.,shipping
+Two items from my order are missing.,shipping
+"The chair arrived with a broken leg, please send a replacement.",shipping
+Do you ship to Norway?,shipping
+The courier left my package at the wrong house.,shipping
+How long does express delivery take?,shipping
+My order was split into three parcels and one never came.,shipping
+Can I change the delivery date to next Monday?,shipping
+"The screen protector came scratched, I'd like a new one sent.",shipping
+The delivery driver said the address doesn't exist.,shipping
+Can I pick up my order from a locker instead?,shipping
+Customs is holding my parcel and asking for documents.,shipping
+"You sent me size M but I ordered L, please swap it.",shipping
+The tracking hasn't updated in five days.,shipping
+My package was marked delivered but I never got it.,shipping
+Can you combine my two open orders into one shipment?,shipping
+"The vase arrived in pieces, can you ship another?",shipping
+Is there free shipping over 50 dollars?,shipping
+"The parcel was soaked when it arrived and the manual is ruined, please resend it.",shipping
+"I need my order before Friday, can you upgrade the shipping?",shipping
+The wrong charger was in the box for my model.,shipping
+My order went to my old address.,shipping
+"The box was opened and resealed, some items look used.",shipping
+"How do I return an item for exchange, not refund?",shipping
+The delivery slot I picked was ignored.,shipping
+I got someone else's order in my box.,shipping
+Can you hold my parcel while I'm away?,shipping
+The pallet delivery needs a time window for our warehouse.,shipping
+Half the screws for the shelf were missing from the package.,shipping
+Why does my order say shipped when nothing has left the warehouse?,shipping
+"The courier wants a signature but I'm at work, can it go to a neighbour?",shipping
+My replacement was sent to the wrong city.,shipping
+Please cancel my subscription at the end of this month.,cancellation
+I want to close my account and delete my data.,cancellation
+How do I stop the automatic renewal?,cancellation
+"Stop charging me, I don't want this plan anymore.",cancellation
+"We're moving to another tool, please end our team plan.",cancellation
+"Cancel my membership, the price increase is too much.",cancellation
+Don't renew my yearly plan.,cancellation
+I'd like to downgrade to free and stop paying.,cancellation
+"Please end my trial now, I won't continue.",cancellation
+How do I terminate the contract before it renews?,cancellation
+Remove my card and cancel everything.,cancellation
+"I keep getting billed for a plan I want to quit, cancel it now.",cancellation
+"Shut down our company workspace, we're closing the business.",cancellation
+Unsubscribe me from the premium tier.,cancellation
+"End my subscription, the app crashes too often to be worth it.",cancellation
+I want out of the annual contract.,cancellation
+Please deactivate my account permanently.,cancellation
+Cancel my plan before the next invoice goes out.,cancellation
+"I signed up by mistake, cancel the account.",cancellation
+"We no longer need the extra seats, cancel those licences.",cancellation
+Please stop my monthly box deliveries for good.,cancellation
+How do I quit the service and export my data first?,cancellation
+"Close my account, I've had enough of the login problems.",cancellation
+"Pause isn't enough, I want to cancel completely.",cancellation
+"I'm not renewing, make sure I'm not charged again.",cancellation
+Cancel the add-on storage plan only.,cancellation
+Terminate my account and send confirmation.,cancellation
+Our school wants to end the licence at term end.,cancellation
+Can I cancel without calling anyone?,cancellation
+"End the plan for my second shop, keep the first.",cancellation
+"Your shipping is too slow, cancel my recurring order.",cancellation
+"Stop the subscription, my card was charged twice already this year.",cancellation
+"I'm leaving the country, close everything.",cancellation
+Delete my profile and cancel the family plan.,cancellation
+"Withdraw me from the auto-pay plan, I'm done.",cancellation
+"Please cancel, we found a cheaper provider.",cancellation
