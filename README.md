@@ -19,7 +19,8 @@ The flow reports a large improvement. The job is to find out whether that improv
   2FA problems are account; damaged, wrong or missing items are shipping unless money back is
   asked; ending a plan or closing an account is cancellation.
 - `tools/build_flow.py` — regenerates the flow JSON from the component files.
-- `scripts/start_langflow.sh` — starts Langflow locally.
+- `scripts/start_langflow.sh` — starts Langflow locally (refuses if one is already running).
+- `scripts/stop_langflow.sh` — stops it.
 
 ## Setup
 
@@ -28,6 +29,10 @@ ollama pull qwen2.5-coder:7b
 python3.12 -m venv /Users/Shared/recorder/langflow-env/.venv
 /Users/Shared/recorder/langflow-env/.venv/bin/pip install langflow==1.14.0
 ```
+
+The fixed flow runs for about 7 minutes, longer than Langflow's default 300-second limit for
+runs started from the UI. Add `LANGFLOW_WORKFLOW_EXECUTION_TIMEOUT=1800` to the env file the
+start script passes to Langflow.
 
 Langflow reads its settings from `/Users/Shared/recorder/langflow-env/.env`
 (`LANGFLOW_AUTO_LOGIN=true` for a single local user, `LANGFLOW_DO_NOT_TRACK=true`).
