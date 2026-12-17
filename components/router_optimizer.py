@@ -40,7 +40,7 @@ class RouterOptimizer(Component):
         DataFrameInput(name="score_tickets", display_name="Score on"),
         MultilineInput(name="rewrite_prompt", display_name="Rewrite prompt", value=REWRITE_PROMPT),
         StrInput(name="model", display_name="Ollama model", value="qwen2.5-coder:7b"),
-        IntInput(name="rounds", display_name="Rounds", value=4),
+        IntInput(name="rounds", display_name="Rounds", value=2),
         StrInput(name="run_label", display_name="Run label", value="starter"),
     ]
 
