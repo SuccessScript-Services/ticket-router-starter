@@ -40,7 +40,7 @@ class RouterOptimizer(Component):
         DataFrameInput(name="score_tickets", display_name="Score on"),
         MultilineInput(name="rewrite_prompt", display_name="Rewrite prompt", value=REWRITE_PROMPT),
         StrInput(name="model", display_name="Ollama model", value="qwen2.5-coder:7b"),
-        IntInput(name="rounds", display_name="Rounds", value=2),
+        IntInput(name="rounds", display_name="Rounds", value=4),
         StrInput(name="run_label", display_name="Run label", value="starter"),
     ]
 
@@ -62,11 +62,11 @@ class RouterOptimizer(Component):
         return self._answers[key]
 
     def accuracy(self, instructions, table):
-        mistakes = []
-        for i, row in enumerate(table.to_dict("records")):
-            answer = self.classify(instructions, row["ticket"], 1000 + i)
-            if answer != row["category"]:
-                mistakes.append((row["ticket"], row["category"], answer))
+        from concurrent.futures import ThreadPoolExecutor  # 4 tickets at a time: same answers, faster
+        rows = table.to_dict("records")
+        with ThreadPoolExecutor(4) as pool:
+            answers = list(pool.map(lambda i: self.classify(instructions, rows[i]["ticket"], 1000 + i), range(len(rows))))
+        mistakes = [(r["ticket"], r["category"], a) for r, a in zip(rows, answers) if a != r["category"]]
         return 1 - len(mistakes) / len(table), mistakes
 
     def rewrite(self, instructions, mistakes, round_number):
