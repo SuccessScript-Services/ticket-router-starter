@@ -89,9 +89,10 @@ class RouterOptimizer(Component):
             lines.append(f"Round {r}: score {score:.3f}  ({len(instructions)} chars)")
         heldout_first = heldout_final = "not measured"
         seconds = time.time() - start
-        lines += ["", f"Score: {first:.3f} -> {score:.3f}", f"Held-out: {fmt(heldout_first)} -> {fmt(heldout_final)}",
-                  f"Time: {seconds:.0f} s", "", "Final instructions:", instructions]
         self.save_row(first, score, heldout_first, heldout_final, seconds)
+        lines += ["", f"Score: {first:.3f} -> {score:.3f}", f"Held-out: {fmt(heldout_first)} -> {fmt(heldout_final)}",
+                  f"Time: {seconds:.0f} s", "", f"Runs CSV (one row per run): {RESULTS_CSV}",
+                  "```\n" + RESULTS_CSV.read_text() + "```", "", "Final instructions:", instructions]
         self.status = f"{first:.3f} -> {score:.3f}"
         return Message(text="  \n".join(lines))
 
